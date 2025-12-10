@@ -28,7 +28,7 @@ Npm
 # Comment faire ?
 
 ```
-git clone https://github.com/<ton-nom-utilisateur>/<ton-repo>.git
+git clone https://github.com/[pseudo]/TP-REACT.JS.git
 cd td-react-intro
 npm install
 ```
